@@ -1,36 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sliders Supplier Form System
 
-## Getting Started
+A modern, highly-responsive internal web application built for the **Sliders Agency** team to manage, submit, and track supplier payment requests.
 
-First, run the development server:
+This application acts as a secure frontend interface that bi-directionally synchronizes with a Google Sheet, making the spreadsheet the absolute source of truth for administrative tracking while providing a premium user experience for the team.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Google Sheets Synchronization**: All forms submitted are instantly appended to a Google Sheet. Both the User and Admin dashboards fetch their data directly from the Google Sheet in real-time, allowing admins to update the status in Excel and have it instantly reflect on the website.
+- **Dynamic Selectors**: "Project", "Supplier", and "Requester" fields are dynamic dropdowns populated from a Firebase database. Users can seamlessly add new entities on-the-fly without leaving the form.
+- **Role-Based Authentication**: Secure Email/Password login powered by Firebase Auth. Users are routed to a standard dashboard, while designated administrators (e.g., `kevin@sliders.agency`) have access to a global Admin Dashboard with direct links to edit the underlying Google Sheet.
+- **Premium UI/UX**: Built with a custom "Glassmorphism" design system utilizing Vanilla CSS. Features include the signature `#E4002B` Sliders red, smooth micro-animations, backdrop blurs, and a clean, organized table layout.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Vanilla CSS (Custom Glassmorphism Design System)
+- **Database**: Firebase Firestore (for dynamic dropdown options: Projects, Suppliers, Requesters)
+- **Authentication**: Firebase Auth
+- **Data Storage / CMS**: Google Sheets API (`googleapis`)
